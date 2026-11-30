@@ -1,5 +1,5 @@
 import type { Encounter } from "./encounters";
-export const portraitFamily = { base: "/storybook/veiled-drawn-portrait.webp" };
+export const portraitFamily = { base: "/storybook/veil-square-portrait.webp" };
 export const encounterScenes = {
   scratch: "/storybook/veiled-scene-scratch.webp",
   kiss: "/storybook/veiled-scene-kiss.webp",

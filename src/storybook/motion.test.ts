@@ -3,7 +3,7 @@ import { motionPose, windPose, butterflyPose, wrapCaption } from "./motion";
 import { assetPaths } from "./render";
 describe("bounded living illustration poses", () => {
   it("loads drawn scenes without actual-photo UI fallback", () => {
-    expect(assetPaths.portrait).toBe("/storybook/veiled-drawn-portrait.webp");
+    expect(assetPaths.portrait).toBe("/storybook/veil-square-portrait.webp");
     expect(Object.values(assetPaths).some(p => /irina-photo|affection/.test(p))).toBe(false);
   });
   it("keeps species motion finite, bounded and independent of frame sampling", () => {

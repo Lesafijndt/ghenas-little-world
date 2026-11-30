@@ -1,0 +1,12 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.env*
+!.env.example
+artifacts/
+.vercel/
+BUILDER-CHECKS.txt
+.vercel
+.env*

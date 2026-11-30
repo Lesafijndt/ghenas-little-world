@@ -1,0 +1,229 @@
+{
+  "license": "CC0 1.0 Universal",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "publisherLicense": "https://bigsoundbank.com/licenses.html",
+  "creator": "Joseph SARDIN",
+  "publisher": "BigSoundBank / LaSonotheque",
+  "recordings": [
+    {
+      "file": "cockatiel-contact.mp3",
+      "title": "Cockatiel parakeet #17",
+      "id": 2785,
+      "source": "https://bigsoundbank.com/cockatiel-parakeet-17-s2785.html",
+      "download": "https://bigsoundbank.com/UPLOAD/mp3/2785.mp3",
+      "durationSeconds": 0.797333
+    },
+    {
+      "file": "cockatiel-answer.mp3",
+      "title": "Cockatiel parakeet #20",
+      "id": 2788,
+      "source": "https://bigsoundbank.com/perruche-calopsitte-20-s2788.html",
+      "download": "https://bigsoundbank.com/UPLOAD/mp3/2788.mp3",
+      "durationSeconds": 0.893333
+    }
+  ],
+  "modifications": "Two original CC0 species calls unchanged. Both user-selected song excerpts extended to8seconds from source recordings, without looping or synthesis; mild background filtering/fades and level matching. No perfect background-isolation claim.",
+  "identity": "Real cockatiel species recordings, not a recording of Ghena.",
+  "userSelectedExcerpt": {
+    "license": "Not represented as CC0; short excerpt specifically selected by user",
+    "file": "totosha-cookie-v2.mp3",
+    "source": "https://www.youtube.com/shorts/W0CUSG5SRZ0",
+    "startSeconds": 0.25,
+    "identity": "Voice in supplied reference video, not Totosha recording",
+    "durationSeconds": 8,
+    "modifications": "Extended original0.25–8.25s excerpt, no repeat/loop/time stretch/pitch shift. Mono48kHz,650Hz highpass/8kHz lowpass, mild FFT denoise and gentle gate, -10dB level adjustment,15/40ms fades. Background reduction, not a claim of perfect TV isolation."
+  },
+  "licenseScope": "CC0 applies only to cockatiel-contact.mp3 and cockatiel-answer.mp3. Both separately credited user-selected song excerpts are not represented as CC0. Active Ghena voice clips are separately credited CC BY recordings. Former unverified/synthetic clips remain excluded.",
+  "userSelectedAdditionalExcerpt": {
+    "file": "totosha-second-song-v2.mp3",
+    "source": "https://www.tiktok.com/@chauenygodinhontr/video/7556000225958055224",
+    "creatorHandle": "@chauenygodinhontr",
+    "title": "canta muitooo #calopsita #calopsitas_mansa #fyp",
+    "startSeconds": 0.65,
+    "durationSeconds": 8,
+    "license": "Not represented as CC0; short reference excerpt specifically selected by user",
+    "identity": "Bird voice from the supplied TikTok reference, not a recording of Totosha",
+    "modifications": "Extended original0.65–8.65s excerpt, no repeat/loop/time stretch/pitch shift. Mono48kHz,250Hz highpass/11kHz lowpass,mild FFT denoise,-0.9dB level adjustment,15/40ms fades."
+  },
+  "ghenaVoiceSet": {
+    "sexVerified": "Per-file publisher evidence",
+    "status": "Five real recordings active: four calls and hiss; beak sound and button completely removed",
+    "syntheticAllowed": false,
+    "undocumentedSexAllowed": false,
+    "identity": "Actual cockatiel recordings, not Ghena herself. No synthesis, pitch changes, time stretching or added music.",
+    "interpretation": "Four distinct natural call excerpts given optional game contexts; not experimentally established translations or four scientifically distinct call types.",
+    "sources": [
+      {
+        "file": "ghena-contact.mp3",
+        "title": "Listen To The Female Cockatiel's Calling Sound - Son Calopsitte Femelle",
+        "creator": "Animal-Sound-Library",
+        "source": "https://www.youtube.com/watch?v=V9NO5d5hqC0",
+        "license": "Creative Commons Attribution license (reuse allowed)",
+        "licenseUrl": "https://www.youtube.com/t/creative_commons",
+        "sex": "female, publisher-labelled",
+        "sexEvidence": "Publisher title explicitly labels the calling bird female.",
+        "startSeconds": 0.5,
+        "durationSeconds": 0.85,
+        "gainDb": -8,
+        "modifications": "Trim, mono conversion, edge fades and gain only; pitch and timing unchanged."
+      },
+      {
+        "file": "ghena-answer.mp3",
+        "title": "Listen To The Female Cockatiel's Calling Sound - Son Calopsitte Femelle",
+        "creator": "Animal-Sound-Library",
+        "source": "https://www.youtube.com/watch?v=V9NO5d5hqC0",
+        "license": "Creative Commons Attribution license (reuse allowed)",
+        "licenseUrl": "https://www.youtube.com/t/creative_commons",
+        "sex": "female, publisher-labelled",
+        "sexEvidence": "Publisher title explicitly labels the calling bird female.",
+        "startSeconds": 2.45,
+        "durationSeconds": 1.12,
+        "gainDb": -10,
+        "modifications": "Trim, mono conversion, edge fades and gain only; pitch and timing unchanged."
+      },
+      {
+        "file": "ghena-soft.mp3",
+        "title": "Listen To The Female Cockatiel's Calling Sound - Son Calopsitte Femelle",
+        "creator": "Animal-Sound-Library",
+        "source": "https://www.youtube.com/watch?v=V9NO5d5hqC0",
+        "license": "Creative Commons Attribution license (reuse allowed)",
+        "licenseUrl": "https://www.youtube.com/t/creative_commons",
+        "sex": "female, publisher-labelled",
+        "sexEvidence": "Publisher title explicitly labels the calling bird female.",
+        "startSeconds": 7,
+        "durationSeconds": 0.65,
+        "gainDb": -8,
+        "modifications": "Trim, mono conversion, edge fades and gain only; pitch and timing unchanged."
+      },
+      {
+        "file": "ghena-alarm.mp3",
+        "title": "Listen To The Female Cockatiel's Calling Sound - Son Calopsitte Femelle",
+        "creator": "Animal-Sound-Library",
+        "source": "https://www.youtube.com/watch?v=V9NO5d5hqC0",
+        "license": "Creative Commons Attribution license (reuse allowed)",
+        "licenseUrl": "https://www.youtube.com/t/creative_commons",
+        "sex": "female, publisher-labelled",
+        "sexEvidence": "Publisher title explicitly labels the calling bird female.",
+        "startSeconds": 10.45,
+        "durationSeconds": 1.25,
+        "gainDb": -5,
+        "modifications": "Trim, mono conversion, edge fades and gain only; pitch and timing unchanged."
+      },
+      {
+        "file": "ghena-hiss.mp3",
+        "title": "S12 - Cockatiel (Nymphicus hollandicus)",
+        "creator": "Bert Thys and Marcel Eens; original footage CaptainLog",
+        "source": "https://doi.org/10.6084/m9.figshare.30465952",
+        "originalSource": "https://www.youtube.com/watch?v=-UO8AC72v0g",
+        "license": "CC BY 4.0 (Figshare supplementary recording)",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sex": "Female as described by original owner Serra laying infertile eggs",
+        "startSeconds": 1.88,
+        "durationSeconds": 0.55,
+        "modifications": "Excerpt from published hissing demonstration. Mono48kHz; 350Hz highpass/12kHz lowpass; mild FFT background reduction; -5dB gain; fades. No synthesis, pitch/time change or added music.",
+        "verification": "Article identifies cockatiel defensive hiss. Video inspected: open bill defensive lunge aligns with broadband non-tonal sound."
+      }
+    ]
+  },
+  "retiredGhenaVoiceSet": {
+    "sexVerified": false,
+    "identity": "Not recordings of Ghena. Recording bird sex is undocumented; no verified female-only library claimed.",
+    "completeness": "Six optional illustrative game sounds, not every sound a female cockatiel can make.",
+    "interpretation": "Labels are possible game contexts, not a translation or a diagnosis.",
+    "sources": [
+      {
+        "files": [
+          "ghena-contact.mp3",
+          "ghena-soft.mp3",
+          "ghena-alarm.mp3"
+        ],
+        "recordingId": 2785,
+        "source": "https://bigsoundbank.com/cockatiel-parakeet-17-s2785.html",
+        "creator": "Joseph SARDIN",
+        "license": "CC0 1.0",
+        "sex": "unspecified",
+        "modifications": "Re-encoded; soft version -8dB; loud-call version two unpitched calls spaced920ms. Loud-call is a gameplay use, not a verified alarm recording."
+      },
+      {
+        "files": [
+          "ghena-answer.mp3"
+        ],
+        "recordingId": 2788,
+        "source": "https://bigsoundbank.com/perruche-calopsitte-20-s2788.html",
+        "creator": "Joseph SARDIN",
+        "license": "CC0 1.0",
+        "sex": "unspecified",
+        "modifications": "Re-encoded without pitch change."
+      },
+      {
+        "files": [
+          "ghena-hiss.mp3",
+          "ghena-beak.mp3"
+        ],
+        "creator": "Original game sound design",
+        "license": "CC0 1.0",
+        "source": "Original noise and grain synthesis; no third-party recording",
+        "sex": "not applicable",
+        "identity": "Illustrative hiss/beak fo ley, not a recording of a female bird.",
+        "modifications": "Illustrative hiss level +14dB, beak +18dB from original synthesis; still quieter than contact calls. No pitch change."
+      }
+    ],
+    "contextReferences": [
+      "https://lafeber.com/pet-birds/cockatiel-sounds/",
+      "https://www.chewy.com/education/bird/cockatiel/5-cockatiel-sounds-and-vocalizations-explained"
+    ],
+    "status": "Removed from runtime and public build at user request: imitations and undocumented sex are not acceptable."
+  },
+  "withdrawnBeakRecording": {
+    "file": "ghena-beak.mp3",
+    "title": "Muffin, My Cockatiel, Grinding Her Beak 💗",
+    "creator": "Feather Beautiful",
+    "source": "https://www.youtube.com/watch?v=i6yZSgH3QCw",
+    "license": "Creative Commons Attribution license (reuse allowed)",
+    "licenseUrl": "https://www.youtube.com/t/creative_commons",
+    "sex": "female, publisher-labelled",
+    "sexEvidence": "Owner title identifies Muffin as her and describes grinding her beak.",
+    "startSeconds": 26,
+    "durationSeconds": 2.8,
+    "gainDb": -8,
+    "modifications": "Trim, mono conversion, mild 300Hz highpass/10kHz lowpass and FFT noise reduction, fades, gain; original recording retained.",
+    "status": "Withdrawn after user reported audible background music; not loaded, played, or shipped."
+  },
+  "withdrawnBeakRecordingV2": {
+    "file": "ghena-beak-v2.mp3",
+    "title": "Sleepy Birdie",
+    "creator": "retrow",
+    "source": "https://www.youtube.com/watch?v=CqXIXNAIsvo",
+    "license": "Creative Commons Attribution license (reuse allowed)",
+    "licenseUrl": "https://www.youtube.com/t/creative_commons",
+    "sex": "Not claimed female; publisher calls Hans him",
+    "startSeconds": 14.7,
+    "durationSeconds": 5,
+    "modifications": "Actual sleeping cockatiel recording. Crop; mono 48kHz; highpass 500Hz/lowpass 11kHz; mild FFT stationary noise reduction; constant +26dB gain; edge fades; safety limiter. No generated audio, musical accompaniment, pitch/time modification.",
+    "verification": "Source video inspected for sleepy beak movements. Local AST classifier music score 0.00177; this is an automated check, not a human listening verdict.",
+    "status": "Removed completely at user request: sounded like tinnitus, not an acceptable beak sound. No replacement requested."
+  },
+  "previousUserSelectedSongExcerpts": [
+    {
+      "license": "Not represented as CC0; short excerpt specifically selected by user",
+      "file": "totosha-cookie.mp3",
+      "source": "https://www.youtube.com/shorts/W0CUSG5SRZ0",
+      "startSeconds": 0.25,
+      "identity": "Voice in supplied reference video, not Totosha recording",
+      "durationSeconds": 3.7,
+      "status": "Replaced by extended8second version; former short file removed from public"
+    },
+    {
+      "file": "totosha-second-song.mp3",
+      "source": "https://www.tiktok.com/@chauenygodinhontr/video/7556000225958055224",
+      "creatorHandle": "@chauenygodinhontr",
+      "title": "canta muitooo #calopsita #calopsitas_mansa #fyp",
+      "startSeconds": 0.65,
+      "durationSeconds": 4,
+      "license": "Not represented as CC0; short reference excerpt specifically selected by user",
+      "identity": "Bird voice from the supplied TikTok reference, not a recording of Totosha",
+      "modifications": "Mono 44.1kHz; gentle 250Hz high-pass/11kHz low-pass, mild FFT denoise, 15ms/40ms fades, +1.1dB level adjustment near existing cookie excerpt. No synthetic voice or melody replacement; complete background isolation not claimed.",
+      "status": "Replaced by extended8second version; former short file removed from public"
+    }
+  ]
+}
